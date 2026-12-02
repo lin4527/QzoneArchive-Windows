@@ -3,7 +3,7 @@
 AI collaborators: please read AGENTS.md for project-specific instructions, architecture details, and safety constraints.
 </details>
 
-# 空间归档 (QzoneArchive)
+# 我们的空间归档 (QzoneArchive)
 
 > **关于本仓库（第三方 Windows 预编译发布版）**：代码与上游项目 [Gaoshu705/QzoneArchive](https://github.com/Gaoshu705/QzoneArchive)（作者 Gaoshu705，GPLv3 协议）一致。本仓库额外在 [Releases](https://github.com/lin4527/QzoneArchive-Windows/releases) 提供现成的 **Windows 安装包（NSIS）** 与 **免安装绿色版**，方便不想自己编译的用户直接下载。其余平台的安装包请前往[上游项目](https://github.com/Gaoshu705/QzoneArchive)获取。
 
